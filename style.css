@@ -772,12 +772,13 @@ body {
     display: none;
 }
 
-@media (max-width: 376px) {
+@media (max-width: 768px) {
 
     body {
         font-size: 16px;
-        max-width: 375px;
+        width: 100%;
         margin: 0 auto;
+
         overflow-x: hidden;
     }
 
@@ -788,8 +789,7 @@ body {
     .header {
         width: 350px;
         height: 72px;
-        margin-top: 50px;
-        margin-left: 12px;
+        margin: 50px auto 0;
         grid-template-columns: 1fr 1fr;
     }
 
@@ -815,12 +815,15 @@ body {
 
     .hero {
         grid-template-columns:1fr;
-        margin: -78px 16px 0 9px;
+        margin: -78px auto 0;
+        width: 100%;
+        max-width: 350px;
     }
 
     .hero__background-image {
         grid-row: 1;
         grid-column: auto;
+        margin-left: -1%;
         width: 350px;
         height: 350px;
     }
@@ -829,8 +832,7 @@ body {
         grid-row: 2;
         width: 335px;
         height: auto;
-        margin-left: 10px;
-        margin-top: -21px;
+        margin: -21px auto 0;
     }
 
     .hero__header-text p {
@@ -944,11 +946,14 @@ body {
 
     .description {
         grid-template-columns:1fr;
-        margin-left: 9px;
+        width: 100%;
+        max-width: 350px;
+        margin: 0 auto;
     }
 
     .description__background-image {
         margin-top: 58px;
+        margin-left: -1%;
         grid-column: auto;
         width: 350px;
         height: 350px;
@@ -956,18 +961,19 @@ body {
     }
 
     .description__text-container {
+        width: 100%;
+        height: auto;
+        max-width: 335px;
         grid-row: 2;
-        margin-top: -25px;
-        margin-left: 11px;
+        margin: -25px auto 0;
     }
 
     .description__header {
-        width: 335px;
         font-size: 36px;
     }
 
     .description__paragraphs {
-        width: 335px;
+        width: 100%;
         margin-top: 20px;
         font-size: 20px;
     }
@@ -976,9 +982,8 @@ body {
         margin-top: 13px;
     }
 
-
     .description__btn {
-        margin-top: 30px;
+        margin-top: 32px;
     }
 
     .background-black-one {
@@ -993,9 +998,10 @@ body {
     }
 
     .stats__text-container {
-        width: 335px;
+        width: 100%;
+        max-width: 335px;
         height: 362px;
-        margin-top: 115px;
+        margin: 115px auto 0;
     }
 
     .stats__text-container p {
@@ -1011,7 +1017,9 @@ body {
     }
 
     .stats__numbers-container {
-        margin-top: 55px;
+        width: 100%;
+        max-width: 335px;
+        margin: 55px auto 0;
         display: grid;
         flex-direction: column;
         gap: 31px;
@@ -1102,7 +1110,6 @@ body {
         height: 672px;
         margin: -42px -1px;
         border-radius: 57px;
-        left: 188px;
     }
 
     .customers__date {
@@ -1157,21 +1164,25 @@ body {
 
     .banner {
         grid-template-columns: 1fr;
-        margin-left: 12px;
+        width: 100%;
+        max-width: 350px;
+        margin: 0 auto;
     }
 
     .banner__background-image {
         grid-row: 1;
-        width: 350px;
+        width: 100%;
+        max-width: 350px;
         height: 350px;
         grid-column: auto;
-        margin-top: 440px;
+        margin: 440px auto 0;
     }
 
     .banner__date {
+        width: 100%;
+        max-width: 335px;
         grid-row: 2;
-        margin-top: 0;
-        margin-left: 8px;
+        margin: 0 auto;
     }
 
     .banner__date h1 {
@@ -1199,8 +1210,12 @@ body {
     }
 
     .banner-faq {
-        width: 335px;
-        margin: 124px 20px;
+        position: static;
+        width: 100%;
+        max-width: 335px;
+        padding-top: 124px;
+        margin: 0 auto 0;
+        height: auto;
     }
 
     .banner-faq__header h1 {
@@ -1216,6 +1231,7 @@ body {
 
     .faq {
         margin-top: 38px;
+        height: auto;
     }
 
     .faq img {
@@ -1294,7 +1310,7 @@ body {
     .cta {
         width: 335px;
         height: auto;
-        margin: 21px 20px;
+        margin: 21px auto;
         flex-direction: column;
     }
 
@@ -1309,7 +1325,7 @@ body {
 
     .footer {
         width: 335px;
-        margin: 20px 20px;
+        margin: 20px auto;
     }
 
     .footer__border-top {
